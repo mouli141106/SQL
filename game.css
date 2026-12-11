@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Isometra&display=swap');
+
+body{
+    background-color: bisque;
+}
+.game{
+    height:800px;
+    width:100%;    
+      display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+   
+}
+
+.start-sent1{
+     font-family: "Isometra", serif;
+  font-weight: 400;
+  font-style: normal;
+     height:300px;
+    width:910px;
+    font-size:30px;
+       display:flex;
+    justify-content:center;
+    align-items: center;
+  
+   
+
+}
+.nub{
+         
+    height:100px;
+    width: 350px; 
+    font-size: larger;  
+     display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+     height:300px;
+    width:910px;
+    display:flex;
+    justify-content: space-evenly;
+   
+}
+#number{
+    height: 45px;
+    width: 280px;
+    display:flex;
+    justify-content: center;
+    align-items: end;
+   
+}
+.numd{
+         font-family: "Isometra", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: large;
+  height:100px;
+   width: 300px;
+   display: flex;
+   align-items: center;
+   justify-content: end;
+    
+   
+}
+
+.btn-game{
+
+    height: 40px;
+    width: 150px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+  
+    border-radius: 6px;
+}
+btn-game:hover{
+     height: 40px;
+    width: 150px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border-radius: 6px;
+}
+.liv{
+    
+         font-family: "Isometra", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2em;
+  height:100px;
+  
+}
